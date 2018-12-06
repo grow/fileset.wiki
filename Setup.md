@@ -1,6 +1,6 @@
 ## Setup
 
-1) Add fileset to `extensions.txt`
+### 1) Add fileset to `extensions.txt`
 
 ```
 git+git://github.com/grow/fileset@HASH
@@ -9,9 +9,9 @@ git+git://github.com/grow/fileset@HASH
 Replace `HASH` with a git commit hash. Always pin to a specific hash to avoid
 any breaking changes from future commits.
 
-2) Run `grow install`
+### 2) Run `grow install`
 
-3) Add `app.yaml`
+### 3) Add `app.yaml`
 
 ```yaml
 runtime: python27
@@ -41,7 +41,7 @@ skip_files:
 - (?!extensions|appengine_config\.py)
 ```
 
-4) Add `appengine_config.py`
+### 4) Add `appengine_config.py`
 
 ```python
 import os
@@ -62,7 +62,7 @@ fileset_REQUIRE_HTTPS = True
 
 See `fileset/config.py` for full list of config options.
 
-5) Update `podspec.yaml`
+### 5) Update `podspec.yaml`
 
 ```yaml
 extensions:
@@ -92,13 +92,13 @@ deployments:
       name: prod
 ```
 
-6) Deploy the server to App Engine.
+### 6) Deploy the server to App Engine.
 
 ```
 gcloud app deploy --project=APPID --promote app.yaml
 ```
 
-7) Generate an auth token
+### 7) Generate an auth token
 
 Future:
 
@@ -128,13 +128,13 @@ print auth.create_auth_token('DESCRIPTION')
 
 ## Local development
 
-Start an App Engine dev server.
+### Start an App Engine dev server.
 
 ```
 dev_appserver.py --port=8088
 ```
 
-Deploy files to the local server.
+### Deploy files to the local server.
 
 ```
 grow deploy -f localhost
@@ -143,13 +143,13 @@ grow deploy -f localhost
 
 ## Deployment
 
-Stage the changes to a branch.
+### Stage changes to a branch.
 
 ```
 grow deploy -f staging
 ```
 
-Deploy the changes to prod.
+### Deploy changes to prod.
 
 ```
 grow deploy -f prod
