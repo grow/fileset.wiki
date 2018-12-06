@@ -22,7 +22,7 @@ includes:
 - extensions/fileset/
 
 handlers:
-- /.*
+- url: /.*
   script: extensions.fileset.server.main.app
 
 skip_files:
