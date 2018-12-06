@@ -81,7 +81,7 @@ deployments:
   staging:
     destination: fileset
     branch: staging
-    host: staging-dot-APPID.appspot.com
+    host: APPID.appspot.com
     env:
       name: staging
   prod:
