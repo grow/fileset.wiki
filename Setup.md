@@ -80,13 +80,11 @@ deployments:
       name: local
   staging:
     destination: fileset
-    branch: staging
     host: APPID.appspot.com
     env:
       name: staging
   prod:
     destination: fileset
-    branch: master
     host: APPID.appspot.com
     env:
       name: prod
